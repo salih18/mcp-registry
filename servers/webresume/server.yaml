@@ -1,0 +1,22 @@
+name: webresume
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - resume
+    - job-search
+    - remote
+about:
+  title: WebResume
+  description: Tailor a resume to a job, write cover letters, publish an online CV, track job applications and practice interviews
+  icon: https://webresume.live/icons/icon-512.png
+remote:
+  transport_type: streamable-http
+  url: https://mcp.webresume.live/mcp
+oauth:
+  - provider: webresume
+    secret: webresume.personal_access_token
+    env: WEBRESUME_PERSONAL_ACCESS_TOKEN
